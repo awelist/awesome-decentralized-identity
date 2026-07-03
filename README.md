@@ -82,6 +82,7 @@
 - **[Veramo](https://veramo.io/)** - A JavaScript framework for creating decentralized identity solutions.
 - **[BrightID](https://www.brightid.org/)** - A project focused on providing decentralized proof of uniqueness.
 - **[Ceramic Network](https://ceramic.network/)** - A platform for building identity and data protocols using DIDs.
+- **[Memdeklaro](https://memdeklaro.org/)** - Memdeklaro - Self-declaration of identity is an ethical alternative to centralized ID.
 
 ## Community and Forums
 
