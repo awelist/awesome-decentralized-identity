@@ -54,6 +54,7 @@
 - **[Everest ID](https://everest.org/)** - A DID-based wallet offering identity management and biometric verification.
 
 ## Development Tools and SDKs
+- [Solana Token Price Alert (n8n)](https://github.com/DeusAcc/n8n-solana-price-alert) - Free n8n workflow: alerts on Telegram when a Solana SPL token price crosses a threshold, no external database, ready in 5 minutes.
 
 - **[SSI Kit by Spruce](https://www.spruceid.com/)** - A suite of tools for building self-sovereign identity applications using DIDs.
 - **[DIDKit](https://github.com/spruceid/didkit)** - An open-source toolkit for creating, resolving, and verifying DIDs and verifiable credentials.
